@@ -258,31 +258,69 @@ def build_repo(repo_root, catalog):
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     readme = f"""<p align="center">
   <a href="https://noumi.ai/resources/ai-skills?utm_source=github-skills&utm_medium=banner">
-    <img src="assets/banner-presales-skills.png" alt="Noumi Presales AI Agent Skills" width="100%" />
+    <img src="assets/banner-presales-skills.png" alt="Noumi Presales AI Agent Skills — 76 SKILL.md Workflows" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://noumi.ai/resources/ai-skills?utm_source=github-skills"><strong>Web Library ({len(manifest)} Skills)</strong></a> ·
-  <a href="https://github.com/noumi-ai/presales-resources"><strong>165 Free Presales Resources</strong></a> ·
-  <a href="https://noumi.ai/use-cases-library?utm_source=github-skills"><strong>Use Cases</strong></a> ·
-  <a href="https://noumi.ai?utm_source=github-skills"><strong>noumi.ai</strong></a> ·
-  <a href="LICENSE"><strong>MIT License</strong></a>
+  <a href="#what-this-repository-is"><strong>Overview</strong></a> ·
+  <a href="#presales-scenarios--pain-points-solved"><strong>Pain Points Solved</strong></a> ·
+  <a href="#quick-install"><strong>Quick Install</strong></a> ·
+  <a href="#full-skills-directory-{len(manifest)}-skills"><strong>All {len(manifest)} Skills</strong></a> ·
+  <a href="https://github.com/noumi-ai/presales-resources"><strong>165 Templates &amp; Resources</strong></a> ·
+  <a href="https://noumi.ai/resources/ai-skills?utm_source=github-skills"><strong>Web Previews</strong></a>
 </p>
 
-> **76 production-ready `SKILL.md` workflows** for Solution Engineers, Solution Consultants, and Presales Architects — covering Discovery, RFPs, Security Questionnaires, PoCs, Architecture Diagrams, ROI Models, and SOW Handoff. Synced daily from [Noumi Free Presales Library](https://noumi.ai/resources/ai-skills?utm_source=github-skills).
+# Presales AI Agent Skills ({len(manifest)} Production `SKILL.md` Workflows)
+
+## What This Repository Is
+
+**`noumi-ai/presales-skills`** is an open-source library of **{len(manifest)} structured AI Agent Skills (`SKILL.md`)** engineered specifically for B2B presales and technical sales workflows. Each skill follows the open [Agent Skills specification](https://skills.sh) so you can install it directly into **Claude Code, Cursor, Codex, OpenClaw, or Gemini CLI** and immediately turn raw deal inputs—RFPs, discovery transcripts, architecture notes, pricing sheets, and legal redlines—into client-ready presales deliverables.
+
+All {len(manifest)} skills are MIT-licensed and synced daily from the open-access [Noumi Free Presales Library](https://noumi.ai/resources/ai-skills?utm_source=github-skills) (where you can also inspect visual page previews and download worked DOCX/XLSX/Draw.io outputs with zero sign-up).
+
+---
+
+## Who This Is Built For
+
+- **Sales Engineers (SEs) & Solution Consultants (SCs)** preparing discovery briefs, tailored customer demos, PoC success plans, and technical RFP responses.
+- **Solutions Architects (SAs)** building AWS/Azure/GCP diagrams, Draw.io/Mermaid topologies, threat models, and TCO comparisons.
+- **Proposal Managers & Bid Teams** extracting compliance matrices, mapping security evidence, and reviewing DPAs or SOW redlines.
+- **Technical Founders & Forward-Deployed Engineers (FDEs)** running complex enterprise deals without a large dedicated bid desk.
+
+---
+
+## Presales Scenarios & Pain Points Solved
+
+| Real-World SE Pain Point | Presales Scenario | Ready-to-Run Skills Included |
+| :--- | :--- | :--- |
+| **Manual RFP parsing eats 8+ hours per bid** and misses subtle mandatory or compliance exceptions | RFP &amp; Security Questionnaires | [`rfp-compliance-matrix-excel-skill`](skills/rfp-compliance-matrix-excel-skill/SKILL.md), [`rfp-evidence-planning-and-response-drafting-skill`](skills/rfp-evidence-planning-and-response-drafting-skill/SKILL.md), [`enterprise-compliance-evidence-mapping-skill`](skills/enterprise-compliance-evidence-mapping-skill/SKILL.md) |
+| **Redrawing clean architecture diagrams** before every technical design review is slow and inconsistent | Technical Architecture &amp; Reviews | [`aws-architecture-diagrams-in-draw-io`](skills/aws-architecture-diagrams-in-draw-io/SKILL.md), [`auto-routed-architecture-diagrams-in-draw-io`](skills/auto-routed-architecture-diagrams-in-draw-io/SKILL.md), [`azure-resource-topology-and-mermaid-diagrams`](skills/azure-resource-topology-and-mermaid-diagrams/SKILL.md), [`architecture-threat-model-and-data-flow-review`](skills/architecture-threat-model-and-data-flow-review/SKILL.md) |
+| **Walking into discovery calls under-prepared** with scattered CRM notes and no stakeholder map | Pre-Call Research &amp; Qualification | [`account-research-brief-for-a-first-sales-call`](skills/account-research-brief-for-a-first-sales-call/SKILL.md), [`discovery-call-preparation-brief`](skills/discovery-call-preparation-brief/SKILL.md), [`buying-committee-stakeholder-mapping-skill`](skills/buying-committee-stakeholder-mapping-skill/SKILL.md) |
+| **Generic demos and unquantified ROI** stall deals when procurement or the CFO steps in | Demo Prototypes &amp; Business Cases | [`clickable-customer-discovery-prototype-skill`](skills/clickable-customer-discovery-prototype-skill/SKILL.md), [`executive-business-case-presentation-skill`](skills/executive-business-case-presentation-skill/SKILL.md), [`azure-architecture-cost-and-tco-estimation-skill`](skills/azure-architecture-cost-and-tco-estimation-skill/SKILL.md) |
+| **PoC scope creep &amp; late-stage SOW / DPA redlines** delay deal closure and break delivery handoff | PoC Execution, Legal &amp; Handoff | [`interactive-customer-proof-of-concept-portal`](skills/interactive-customer-proof-of-concept-portal/SKILL.md), [`dpa-review-skill`](skills/dpa-review-skill/SKILL.md), [`vendor-ai-security-review-skill`](skills/vendor-ai-security-review-skill/SKILL.md), [`word-statement-of-work-redlining-skill`](skills/word-statement-of-work-redlining-skill/SKILL.md) |
+| **Battlecards go stale** and competitive objections catch reps off guard on live calls | Competitive Enablement &amp; QBRs | [`competitive-technical-profiling-and-battlecard-skill`](skills/competitive-technical-profiling-and-battlecard-skill/SKILL.md), [`technical-sales-objection-handling-skill`](skills/technical-sales-objection-handling-skill/SKILL.md), [`deal-signal-and-pipeline-risk-review-skill`](skills/deal-signal-and-pipeline-risk-review-skill/SKILL.md) |
+
+---
+
+## Why This Library Is One of a Kind
+
+1. **The only open-source Agent Skills library built end-to-end for B2B presales** — most skill repositories focus on software engineering or generic marketing copy; this collection covers all **10 real presales deal stages** from first-call discovery to QBR expansion.
+2. **Real operational playbooks, not one-line prompts** — every `SKILL.md` encodes domain gates, evidence-separation rules (verified facts vs. assumptions), structured output schemas, and quality checks.
+3. **Paired with editable templates &amp; visual worked examples** — pair these {len(manifest)} AI skills with our companion repository [`noumi-ai/presales-resources`](https://github.com/noumi-ai/presales-resources) (87 editable Excel/Word/PPTX/Draw.io templates + 2 guides) or inspect finished outputs on [noumi.ai/resources](https://noumi.ai/resources/ai-skills?utm_source=github-skills).
+4. **Zero email gate, MIT-licensed, and auto-synced daily** — inspect every instruction line in Git, fork for your own SE team, or install via CLI in 5 seconds.
 
 ---
 
 ## Quick Install
 
-Install all **{len(manifest)} presales skills** into Claude Code, Cursor, Codex, OpenClaw, or Gemini CLI with a single command via [`skills.sh`](https://skills.sh):
+Install all **{len(manifest)} presales skills** into Claude Code, Cursor, Codex, OpenClaw, or Gemini CLI in one command:
 
 ```bash
 npx skills add noumi-ai/presales-skills
 ```
 
-Or install a single skill by name:
+Install a single skill (example: Excel RFP compliance matrix):
 
 ```bash
 npx skills add noumi-ai/presales-skills --skill rfp-compliance-matrix-excel-skill
@@ -296,20 +334,9 @@ npx skills add noumi-ai/presales-skills --list
 
 ---
 
-## GitHub Skills vs. Noumi Interactive Workspace
-
-| Need | This GitHub Repo (`presales-skills`) | [Noumi Free Library & Workspace](https://noumi.ai/resources/ai-skills?utm_source=github-skills) |
-| :--- | :--- | :--- |
-| **Use inside Claude Code / Cursor / Codex** | Instant CLI install (`npx skills add`) | Copy `SKILL.md` or download full `.zip` with sample input & output |
-| **Visual preview of real deliverables** | Markdown instructions only | High-res page previews + worked DOCX / XLSX / PPTX / Draw.io examples |
-| **Multi-file deal context (200-page RFPs + calls + SOWs)** | Manual prompt & local files | Persistent deal workspace with source-grounded traceability |
-| **Editable client-ready exports & data isolation** | Local markdown / manual formatting | Native editable Word/Excel/PPTX exports in an encrypted, isolated workspace |
-
----
-
 ## Browse by Presales Deal Stage
 
-| Deal Stage | Skills | Web Gallery & Worked Examples |
+| Deal Stage | Skills | Web Previews &amp; Worked Examples |
 | :--- | :---: | :--- |
 {chr(10).join(stage_nav_rows)}
 
@@ -321,11 +348,23 @@ npx skills add noumi-ai/presales-skills --list
 
 ---
 
-## Contributing & Sync
+## Frequently Asked Questions (FAQ)
 
-- **Single Source of Truth:** Skills in this repository are automatically synced daily from [`noumi.ai/resources/ai-skills`](https://noumi.ai/resources/ai-skills?utm_source=github-skills) via GitHub Actions (last synced: `{today}`).
-- **Have a presales workflow you want turned into a skill?** Open an issue or browse all **165 free presales assets** (87 editable templates + {len(manifest)} AI skills + 2 guides) at **[noumi.ai/resources](https://noumi.ai/resources?utm_source=github-skills)**.
-- **License:** MIT — free to use, adapt, and share across your presales team.
+### What are the best open-source AI skills for Sales Engineers and Solution Consultants?
+This repository (`noumi-ai/presales-skills`) provides {len(manifest)} MIT-licensed `SKILL.md` workflows covering all 10 B2B presales stages—including RFP compliance matrices, AWS/Azure/GCP architecture diagrams in Draw.io and Mermaid, discovery call preparation, PoC portals, TCO/ROI models, DPA/security reviews, and SOW redlining.
+
+### How do I install these presales skills in Claude Code, Cursor, Codex, or Gemini CLI?
+Run `npx skills add noumi-ai/presales-skills` to install the full collection via the open `skills.sh` CLI, or add `--skill <skill-name>` to install an individual workflow directly into your agent's local skills directory.
+
+### Are these presales skills free to use without signing up?
+Yes. Every `SKILL.md` in this repository is MIT-licensed and free to clone, modify, and share internally. Companion editable Excel, Word, PowerPoint, and Draw.io templates are also available with zero email gate in [`noumi-ai/presales-resources`](https://github.com/noumi-ai/presales-resources) and at [noumi.ai/resources](https://noumi.ai/resources/ai-skills?utm_source=github-skills).
+
+### When should I use local Agent Skills vs. a dedicated presales workspace like Noumi?
+Local Agent Skills work best for fast, single-task runs on individual files inside your coding/CLI agent. When a live enterprise deal spans a 200-page RFP, shifting addendum emails, call recordings, and multi-file proposals that require quote-level source traceability and editable team outputs inside an encrypted, isolated workspace, you can run the full deal workflow in [Noumi](https://noumi.ai?utm_source=github-skills).
+
+---
+
+*Auto-synced daily from [`noumi.ai/resources/ai-skills`](https://noumi.ai/resources/ai-skills?utm_source=github-skills) (last synced: `{today}`) · Licensed under [MIT](LICENSE).*
 """
     with open(os.path.join(repo_root, "README.md"), "w", encoding="utf-8") as f:
         f.write(readme)
