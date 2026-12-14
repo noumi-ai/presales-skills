@@ -1,6 +1,6 @@
 ---
 name: azure-commitment-savings-and-tco-review-skill
-description: "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: \\\"optimize Azure costs\\\", \\\"reduce cloud spending\\\", \\\"rightsize resources\\\", \\\"find idle resources\\\", \\\"orphaned disk\\\", \\\"deleted VM still charged\\\", \\\"public IP still charging\\\", \\\"reservation utilization\\\", \\\"Savings Plan coverage\\\", \\\"commitment recommendation\\\", \\\"why is pay-as-you-go still charged\\\". DO NOT USE FOR: cost spikes, forecasts, pricing estimates, budgets, or governance."
+description: "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: \"optimize Azure costs\", \"reduce cloud spending\", \"rightsize resources\", \"find idle resources\", \"orphaned disk\", \"deleted VM still charged\", \"public IP still charging\", \"reservation utilization\", \"Savings Plan coverage\", \"commitment recommendation\", \"why is pay-as-you-go still charged\". DO NOT USE FOR: cost spikes, forecasts, pricing estimates, budgets, or governance."
 license: MIT
 metadata:
   author: noumi-ai

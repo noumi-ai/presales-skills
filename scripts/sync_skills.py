@@ -129,7 +129,7 @@ def yaml_quote(s):
     s = re.sub(r"\s+", " ", s or "").strip()
     if len(s) > 980:
         s = s[:977].rstrip() + "..."
-    s = s.replace("\\", "\\\\").replace('"', '\\"')
+    s = s.replace('\\"', '"').replace("\\", "").replace('"', '\\"')
     return f'"{s}"'
 
 
@@ -287,7 +287,7 @@ npx skills add noumi-ai/presales-skills
 Or install a single skill by name:
 
 ```bash
-npx skills add noumi-ai/presales-skills --skill rfp-compliance-matrix
+npx skills add noumi-ai/presales-skills --skill rfp-compliance-matrix-excel-skill
 ```
 
 List all available skills before installing:
