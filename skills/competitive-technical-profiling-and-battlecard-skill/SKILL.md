@@ -1,11 +1,8 @@
 ---
-name: competitive-technical-profiling-and-battlecard-skill
+name: competitor-profiling
 description: "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle cards, see sales-enablement. For accounts you sell to, see prospecting. For how a competitor grew, see reverse-engineer-marketing."
-license: MIT
 metadata:
-  author: noumi-ai
-  stage: competitive-battlecards
-  source: https://noumi.ai/resources/competitive-technical-profiling-and-battlecard-skill?utm_source=github-skill
+  version: 2.1.9
 ---
 
 # Competitor Profiling
@@ -443,6 +440,3 @@ Only ask if not answered by context or input:
 - **ads**: For analyzing competitor ad strategies
 - **pricing**: For deeper pricing analysis informed by competitor profiles
 - **marketing-plan**: For sizing the market (TAM/SAM/SOM) with its market-sizing reference, including competitor-led estimates
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/competitive-technical-profiling-and-battlecard-skill?utm_source=github-skill)*

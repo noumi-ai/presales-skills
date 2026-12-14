@@ -1,11 +1,6 @@
 ---
-name: draw-io-diagram-creation-with-an-mcp-workspace
+name: drawio
 description: "Always use when user asks to create, generate, draw, or design a diagram, flowchart, architecture diagram, ER diagram, sequence diagram, class diagram, network diagram, mockup, wireframe, or UI sketch, or mentions draw.io, drawio, drawoi, .drawio files, or diagram export to PNG/SVG/PDF. Exception: in a chat that shows diagrams inline (VS Code's or Grok Build Desktop's (formerly Cursor's) own chat, Claude.ai, ChatGPT) where the draw.io MCP server's create_diagram tool is available, call that tool instead, unless the user asks for a file or an export. Grok Build TUI, Claude Code, Codex and Copilot CLI, also in their VS Code and JetBrains extensions, don't show diagrams inline: use this skill there."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/draw-io-diagram-creation-with-an-mcp-workspace?utm_source=github-skill
 ---
 
 # Draw.io Diagram Skill
@@ -389,6 +384,3 @@ node <skill-folder>/scripts/find-shapes.js "aws4 lambda" "github" "slack"
 | Export produces empty/corrupt file, or the diagram looks blank | Invalid XML, or missing root cells `id="0"` and `id="1"` | Run the [repair pass](#repair-pass) and check the [basic structure](#basic-structure) |
 | `GPU process isn't usable. Goodbye.` during convert/layout/export | Electron cannot start a GPU process — typical on Windows remote-desktop sessions, VMs, and CI runners. The `os_crypt` / `Failed to decrypt` lines printed before it are unrelated noise | Retry the same command with `--disable-gpu` added; draw.io Desktop's own `--disable-acceleration` switch has the same effect |
 | Browser opens with an empty diagram in `url` mode | `cmd.exe` stripped the `#R...` fragment | Use the `.url` file workaround on Windows/WSL2 (see [Opening the URL](#opening-the-url)) — never pass the URL directly to `cmd.exe /c start` |
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/draw-io-diagram-creation-with-an-mcp-workspace?utm_source=github-skill)*

@@ -1,11 +1,6 @@
 ---
-name: account-expansion-and-whitespace-planning-skill
-description: "Find the expansion whitespace in an account or a book - what they own vs. what they could own, the evidence for each play, and the open opps to create. Use when the user asks \"what's the whitespace at [account]\", \"where can I expand [account]\", \"upsell opportunities in my book\", or \"which customers should I be growing\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/account-expansion-and-whitespace-planning-skill?utm_source=github-skill
+name: expansion-whitespace
+description: Find the expansion whitespace in an account or a book - what they own vs. what they could own, the evidence for each play, and the open opps to create. Use when the user asks "what's the whitespace at [account]", "where can I expand [account]", "upsell opportunities in my book", or "which customers should I be growing".
 ---
 
 # Expansion Whitespace
@@ -101,6 +96,3 @@ tiers:
   gated-writes: opportunity creation the user accepts, within connector
                 permissions, verified per record with evidence citations
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/account-expansion-and-whitespace-planning-skill?utm_source=github-skill)*

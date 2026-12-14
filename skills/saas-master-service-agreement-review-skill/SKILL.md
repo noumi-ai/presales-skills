@@ -1,11 +1,11 @@
 ---
-name: saas-master-service-agreement-review-skill
-description: "Reference: review of SaaS subscription agreements with attention to the terms that matter most in subscription deals — auto-renewal mechanics, price escalation, data portability, uptime SLAs, and subprocessor rights. Loaded by /commercial-legal:review when a SaaS or subscription agreement is detected."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: proposal-sow-handoff
-  source: https://noumi.ai/resources/saas-master-service-agreement-review-skill?utm_source=github-skill
+name: saas-msa-review
+description: >
+  Reference: review of SaaS subscription agreements with attention to the terms
+  that matter most in subscription deals — auto-renewal mechanics, price escalation,
+  data portability, uptime SLAs, and subprocessor rights. Loaded by
+  /commercial-legal:review when a SaaS or subscription agreement is detected.
+user-invocable: false
 ---
 
 # SaaS / Subscription Agreement Review
@@ -243,5 +243,3 @@ Calibrate based on contract value and switching cost. A $5K/year tool with easy 
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
 
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/saas-master-service-agreement-review-skill?utm_source=github-skill)*

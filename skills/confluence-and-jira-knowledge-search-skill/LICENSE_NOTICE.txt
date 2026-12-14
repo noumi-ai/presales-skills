@@ -1,0 +1,10 @@
+Confluence and Jira knowledge search skill
+
+Upstream publisher: Atlassian
+License: Apache-2.0
+Source: https://github.com/atlassian/atlassian-mcp-server/blob/main/skills/search-company-knowledge/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under Apache-2.0.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.
+Apache-2.0 Note: Original copyright, patent, trademark, and attribution notices are retained.

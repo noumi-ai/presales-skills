@@ -1,11 +1,24 @@
 ---
-name: enterprise-document-extraction-with-docling
-description: "Use Docling to understand the content of documents in any supported format — PDF (born-digital or scanned), DOCX, PPTX, XLSX, HTML, Markdown, AsciiDoc, CSV, images, audio, and XML — by converting them into a unified DoclingDocument (Markdown or structured JSON). Use this skill whenever you need to read, parse, convert, extract, or chunk a document you cannot read directly: \"what's in this PDF\", \"convert this to markdown\", \"extract the tables\", \"chunk this for RAG\", \"read this scanned document\", \"parse this DOCX/PPTX\". Covers the `docling` CLI, the Python SDK (DocumentConverter + PipelineOptions), the remote Service Client (self-hosted or managed docling-serve), and the docling-slim install extras for a minimal dependency footprint."
+name: docling
+description: >
+  Use Docling to understand the content of documents in any supported format —
+  PDF (born-digital or scanned), DOCX, PPTX, XLSX, HTML, Markdown, AsciiDoc,
+  CSV, images, audio, and XML — by converting them into a unified
+  DoclingDocument (Markdown or structured JSON). Use this skill whenever you
+  need to read, parse, convert, extract, or chunk a document you cannot read
+  directly: "what's in this PDF", "convert this to markdown", "extract the
+  tables", "chunk this for RAG", "read this scanned document", "parse this
+  DOCX/PPTX". Covers the `docling` CLI, the Python SDK (DocumentConverter +
+  PipelineOptions), the remote Service Client (self-hosted or managed
+  docling-serve), and the docling-slim install extras for a minimal dependency
+  footprint.
 license: MIT
+compatibility: Requires Python 3.10+
 metadata:
-  author: noumi-ai
-  stage: rfp-security-compliance
-  source: https://noumi.ai/resources/enterprise-document-extraction-with-docling?utm_source=github-skill
+  author: docling-project
+  version: "1.0"
+  upstream: https://github.com/docling-project/docling
+allowed-tools: Bash(docling:*) Bash(docling-tools:*) Bash(python3:*) Bash(python:*) Bash(uvx:*) Bash(uv:*) Bash(pip:*)
 ---
 
 # Docling
@@ -68,6 +81,3 @@ uvx --from docling docling report.pdf --to md --output /tmp/
 - If the user does not specify a format, ask whether they want **Markdown** (readable) or **JSON / DoclingDocument** (structured, lossless).
 - For tables, prefer `export_to_markdown()` / `export_to_dataframe()` on the table item (Python) — see [references/python-sdk.md](references/python-sdk.md).
 - If a converted PDF comes back near-empty, repeated, or full of `�`, the source is likely scanned or complex layout — retry with OCR or `--pipeline vlm` (see [references/cli.md](references/cli.md)).
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/enterprise-document-extraction-with-docling?utm_source=github-skill)*

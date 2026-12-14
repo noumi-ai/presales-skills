@@ -1,0 +1,10 @@
+Mutual action plan from a target go-live date
+
+Upstream publisher: Anthropic
+License: Apache-2.0
+Source: https://github.com/anthropics/knowledge-work-plugins/blob/main/sales/skills/close-plan/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under Apache-2.0.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.
+Apache-2.0 Note: Original copyright, patent, trademark, and attribution notices are retained.

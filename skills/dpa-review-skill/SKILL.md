@@ -1,11 +1,11 @@
 ---
-name: dpa-review-skill
-description: "Review a Data Processing Agreement against your DPA playbook — auto-detects whether you're processor or controller and applies the right half of the playbook. Use when the user says \"review this DPA\", \"check this data processing addendum\", \"customer sent their DPA\", \"is this DPA okay\", or attaches a DPA."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: rfp-security-compliance
-  source: https://noumi.ai/resources/dpa-review-skill?utm_source=github-skill
+name: dpa-review
+description: >
+  Review a Data Processing Agreement against your DPA playbook — auto-detects
+  whether you're processor or controller and applies the right half of the playbook.
+  Use when the user says "review this DPA", "check this data processing addendum",
+  "customer sent their DPA", "is this DPA okay", or attaches a DPA.
+argument-hint: "[file | Drive link | paste text]"
 ---
 
 # /dpa-review
@@ -243,6 +243,3 @@ End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the 
 - It doesn't draft a DPA from scratch. If the answer is "use our template," pull the template from the seed docs path in the config CLAUDE.md.
 - It doesn't do the Transfer Impact Assessment itself — it flags when one is needed.
 - It doesn't decide whether to accept terms outside the fallbacks. It routes those per the escalation table.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/dpa-review-skill?utm_source=github-skill)*

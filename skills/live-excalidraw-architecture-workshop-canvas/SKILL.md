@@ -1,11 +1,6 @@
 ---
-name: live-excalidraw-architecture-workshop-canvas
-description: "Excalidraw canvas toolkit for creating, editing, and refining diagrams on a live canvas. Use when an agent needs to (1) draw or lay out diagrams, (2) iteratively refine them by describing the scene and screenshotting its own work, (3) export/import .excalidraw files or PNG/SVG images, (4) save/restore canvas snapshots, (5) convert Mermaid to Excalidraw, or (6) perform element-level CRUD, alignment, distribution, grouping, duplication, and locking. Primary interface is the bundled CLI (npx -y mcp-excalidraw-server <command>) which auto-starts the canvas server; MCP tools and a REST API are equivalent alternatives."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/live-excalidraw-architecture-workshop-canvas?utm_source=github-skill
+name: excalidraw-skill
+description: Excalidraw canvas toolkit for creating, editing, and refining diagrams on a live canvas. Use when an agent needs to (1) draw or lay out diagrams, (2) iteratively refine them by describing the scene and screenshotting its own work, (3) export/import .excalidraw files or PNG/SVG images, (4) save/restore canvas snapshots, (5) convert Mermaid to Excalidraw, or (6) perform element-level CRUD, alignment, distribution, grouping, duplication, and locking. Primary interface is the bundled CLI (npx -y mcp-excalidraw-server <command>) which auto-starts the canvas server; MCP tools and a REST API are equivalent alternatives.
 ---
 
 # Excalidraw Skill
@@ -285,6 +280,3 @@ By default, snapshots are in memory and lost on restart. Set `EXCALIDRAW_DATA_DI
 ## References
 
 - `references/cheatsheet.md`: full CLI reference, the 27 MCP tools, REST API endpoints + payload shapes, and the diagram design guide (colors, sizing).
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/live-excalidraw-architecture-workshop-canvas?utm_source=github-skill)*

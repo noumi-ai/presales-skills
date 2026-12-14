@@ -1,0 +1,9 @@
+Editorial diagram design for technical briefings
+
+Upstream publisher: Cathryn Lavery
+License: MIT
+Source: https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

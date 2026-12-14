@@ -1,11 +1,11 @@
 ---
-name: html-visual-explanations-for-system-workflows
-description: "Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, diff or plan reviews, project recaps, comparison tables, slide decks, animated explainers, narrated MP4 videos, and other visual explanations."
+name: visual-explainer
+description: Generate self-contained HTML visual explanations for systems, code changes, plans, data, and technical concepts. Use for diagrams, architecture overviews, diff or plan reviews, project recaps, comparison tables, slide decks, animated explainers, narrated MP4 videos, and other visual explanations.
 license: MIT
+compatibility: Requires a browser to view generated HTML files. Optional surf-cli for AI image generation.
 metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/html-visual-explanations-for-system-workflows?utm_source=github-skill
+  author: nicobailon
+  version: "0.16.0"
 ---
 
 # Visual Explainer
@@ -90,6 +90,3 @@ Exact, calm, visual, and specific to the subject: someone who understands the sy
 □ one look at the sheet: the first screen is the answer; each figure states its claim and draws the mechanism; it would not pass for a generic template
 □ slides: each fits, all source items are covered, the delivery check passes
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/html-visual-explanations-for-system-workflows?utm_source=github-skill)*

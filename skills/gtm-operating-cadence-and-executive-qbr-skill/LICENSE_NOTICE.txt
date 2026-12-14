@@ -1,0 +1,9 @@
+GTM operating cadence and executive QBR skill
+
+Upstream publisher: GitHub
+License: MIT
+Source: https://github.com/github/awesome-copilot/blob/main/skills/gtm-operating-cadence/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

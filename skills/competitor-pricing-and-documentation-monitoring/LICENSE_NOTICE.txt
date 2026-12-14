@@ -1,0 +1,9 @@
+Competitor pricing and documentation monitoring
+
+Upstream publisher: Firecrawl
+License: ISC
+Source: https://github.com/firecrawl/cli/blob/main/skills/firecrawl-monitor/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under ISC.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

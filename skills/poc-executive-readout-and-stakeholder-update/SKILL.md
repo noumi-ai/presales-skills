@@ -1,11 +1,7 @@
 ---
-name: poc-executive-readout-and-stakeholder-update
-description: "Generate a stakeholder update tailored to audience and cadence. Use when writing a weekly or monthly status for leadership, announcing a launch, escalating a risk or blocker, or translating the same progress into exec-brief, engineering-detail, or customer-facing versions."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: poc-pov
-  source: https://noumi.ai/resources/poc-executive-readout-and-stakeholder-update?utm_source=github-skill
+name: stakeholder-update
+description: Generate a stakeholder update tailored to audience and cadence. Use when writing a weekly or monthly status for leadership, announcing a launch, escalating a risk or blocker, or translating the same progress into exec-brief, engineering-detail, or customer-facing versions.
+argument-hint: "<update type and audience>"
 ---
 
 # Stakeholder Update
@@ -354,6 +350,3 @@ Keep updates scannable. Use bold for key points, bullets for lists. Executive up
 - For executives, frame everything in terms of outcomes and goals, not activities and tasks.
 - If there is bad news, lead with it. Do not hide it after good news.
 - Match the length to the audience's attention. Executives get a few bullets. Engineering gets the details they need.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/poc-executive-readout-and-stakeholder-update?utm_source=github-skill)*

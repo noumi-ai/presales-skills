@@ -1,11 +1,6 @@
 ---
-name: interface-design-research-for-a-demo-prototype
+name: ui-ux-pro-max
 description: "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/interface-design-research-for-a-demo-prototype?utm_source=github-skill
 ---
 
 # UI/UX Pro Max - Design Intelligence
@@ -248,6 +243,3 @@ Then synthesize the design system + detailed searches and implement.
 ## Before Delivering App UI
 
 Read `references/pro-rules.md` and run through its canonical Pre-Delivery Checklist (icon/visual-element discipline, interaction feedback, light/dark contrast, safe-area layout, and accessibility — scoped to native/mobile app UI such as iOS, Android, React Native, and Flutter). Also read `references/quick-reference.md` directly for the §1–§3 (CRITICAL + HIGH) final pass, or for full stack-agnostic rules on web and desktop UI.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/interface-design-research-for-a-demo-prototype?utm_source=github-skill)*

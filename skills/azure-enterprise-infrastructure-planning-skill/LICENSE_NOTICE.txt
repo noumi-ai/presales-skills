@@ -1,0 +1,9 @@
+Azure enterprise infrastructure planning skill
+
+Upstream publisher: Microsoft
+License: MIT
+Source: https://github.com/microsoft/azure-skills/blob/main/skills/azure-enterprise-infra-planner/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

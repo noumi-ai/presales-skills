@@ -1,11 +1,6 @@
 ---
-name: discovery-call-preparation-brief
-description: "Pre-call brief for an upcoming meeting - attendees, account history, prior call context from transcripts, open opportunity status, and suggested discovery questions. Use when the user asks \"prep me for [meeting/company]\", \"call prep [company]\", \"I'm meeting with [company], prep me\", \"get me ready for [meeting]\", or \"what do I need to know before my [time] call\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/discovery-call-preparation-brief?utm_source=github-skill
+name: call-prep
+description: Pre-call brief for an upcoming meeting - attendees, account history, prior call context from transcripts, open opportunity status, and suggested discovery questions. Use when the user asks "prep me for [meeting/company]", "call prep [company]", "I'm meeting with [company], prep me", "get me ready for [meeting]", or "what do I need to know before my [time] call".
 ---
 
 # Call Prep
@@ -115,6 +110,3 @@ tiers:
   read-only:    live calendar + crm + transcripts + email + chat reads
   gated-writes: none (prep only reads)
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/discovery-call-preparation-brief?utm_source=github-skill)*

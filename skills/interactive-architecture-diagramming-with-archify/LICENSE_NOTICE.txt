@@ -1,0 +1,10 @@
+Interactive architecture diagramming with Archify
+
+Upstream publisher: Archify
+License: Apache-2.0 / MIT
+Source: https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under Apache-2.0 / MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.
+Apache-2.0 Note: Original copyright, patent, trademark, and attribution notices are retained.

@@ -1,11 +1,7 @@
 ---
-name: enterprise-compliance-evidence-mapping-skill
-description: "Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, required approvals, and risk areas. Use when launching a feature that touches personal data, when marketing or product proposes something with regulatory implications, or when you need to know which approvals and jurisdictional requirements apply before proceeding."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: rfp-security-compliance
-  source: https://noumi.ai/resources/enterprise-compliance-evidence-mapping-skill?utm_source=github-skill
+name: compliance-check
+description: Run a compliance check on a proposed action, product feature, or business initiative, surfacing applicable regulations, required approvals, and risk areas. Use when launching a feature that touches personal data, when marketing or product proposes something with regulatory implications, or when you need to know which approvals and jurisdictional requirements apply before proceeding.
+argument-hint: "<action or initiative to check>"
 ---
 
 # /compliance-check -- Compliance Review
@@ -276,6 +272,3 @@ Escalate regulatory developments to senior counsel or leadership when:
 1. **Be specific** — "We want to email all our users" is better than "marketing campaign."
 2. **Include the geography** — Compliance requirements vary by jurisdiction.
 3. **Mention the data** — What personal data is involved? This drives most compliance requirements.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/enterprise-compliance-evidence-mapping-skill?utm_source=github-skill)*

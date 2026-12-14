@@ -1,0 +1,9 @@
+Executive summary writing and revision skill
+
+Upstream publisher: Siqi Chen / blader
+License: MIT
+Source: https://github.com/blader/humanizer/blob/main/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

@@ -1,0 +1,9 @@
+Publish Mermaid architecture diagrams in Word
+
+Upstream publisher: GitHub
+License: MIT
+Source: https://github.com/github/awesome-copilot/blob/main/skills/markdown-to-word-mermaid/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

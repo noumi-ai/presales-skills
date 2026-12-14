@@ -1,0 +1,9 @@
+Interactive web presentation from a demo storyline
+
+Upstream publisher: Zara Zhang
+License: MIT
+Source: https://github.com/zarazhangrui/frontend-slides/blob/main/plugins/frontend-slides/skills/frontend-slides/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

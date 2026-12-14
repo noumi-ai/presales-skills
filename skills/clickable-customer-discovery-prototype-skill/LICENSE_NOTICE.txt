@@ -1,0 +1,9 @@
+Clickable customer discovery prototype skill
+
+Upstream publisher: AWS Samples
+License: MIT-0
+Source: https://github.com/aws-samples/sample-aidlc-discovery/blob/main/skills/discovery-prototype/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT-0.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

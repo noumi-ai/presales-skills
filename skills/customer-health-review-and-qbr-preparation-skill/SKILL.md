@@ -1,11 +1,6 @@
 ---
-name: customer-health-review-and-qbr-preparation-skill
-description: "Health check on a customer account and QBR-ready prep - relationship strength, engagement trend, risk signals, value delivered, and the agenda that makes the review worth their time. Use when the user asks \"how healthy is [account]\", \"customer health check\", \"prep the [account] QBR\", \"business review prep\", or \"are we at risk with [customer]\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/customer-health-review-and-qbr-preparation-skill?utm_source=github-skill
+name: customer-health
+description: Health check on a customer account and QBR-ready prep - relationship strength, engagement trend, risk signals, value delivered, and the agenda that makes the review worth their time. Use when the user asks "how healthy is [account]", "customer health check", "prep the [account] QBR", "business review prep", or "are we at risk with [customer]".
 ---
 
 # Customer Health
@@ -112,6 +107,3 @@ tiers:
                 connector permissions, verified; meeting booking hands
                 to schedule-meeting
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/customer-health-review-and-qbr-preparation-skill?utm_source=github-skill)*

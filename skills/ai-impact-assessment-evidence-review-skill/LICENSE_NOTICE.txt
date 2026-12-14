@@ -1,0 +1,10 @@
+AI impact assessment evidence review skill
+
+Upstream publisher: Anthropic
+License: Apache-2.0
+Source: https://github.com/anthropics/claude-for-legal/blob/main/ai-governance-legal/skills/aia-generation/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under Apache-2.0.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.
+Apache-2.0 Note: Original copyright, patent, trademark, and attribution notices are retained.

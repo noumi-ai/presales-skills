@@ -1,0 +1,9 @@
+SVG architecture, sequence and data-flow diagrams
+
+Upstream publisher: Bybit Engineering
+License: MIT
+Source: https://github.com/bybit-exchange/svg-diagram/blob/main/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

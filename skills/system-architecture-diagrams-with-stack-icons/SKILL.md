@@ -1,11 +1,8 @@
 ---
-name: system-architecture-diagrams-with-stack-icons
+name: stack-diagram
 description: "Create cloud-architecture-style diagrams of tech stacks, system architectures, infra layouts, and service topologies — with real brand logos, grouped containers, and clean orthogonal arrows — delivered as self-contained HTML, a PNG image, a React/TSX component, or a live artifact. Use this skill whenever the user asks for an architecture / system / stack / infra diagram, a tech-stack overview, a service topology, a cloud-vendor-style diagram, or wants tech logos arranged into a picture of how their services connect — in any language, even if they don't name an output format, and even if the tools involved aren't cloud services."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/system-architecture-diagrams-with-stack-icons?utm_source=github-skill
+license: MIT (see LICENSE); bundled fonts are SIL OFL 1.1
+compatibility: Python 3.9+ and network access to fetch logos; PNG output also needs Playwright with Chromium
 ---
 
 # stack-diagram
@@ -157,6 +154,3 @@ python3 scripts/share.py submit out.png out-dark.png --title "..." --stack "..."
 If `share.py` rejects a PNG as too large, re-render with a lower `--scale` and show the new pair before sending.
 
 Tell the user the URL, that a held post appears only after a manual review, and the path where `share.py` says it saved the delete key. To delete later: `python3 scripts/share.py delete <id>` (`list` shows saved posts). If the gallery could confirm the GitHub login they gave, signing in with that account on the gallery deletes it too.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/system-architecture-diagrams-with-stack-icons?utm_source=github-skill)*

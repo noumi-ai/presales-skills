@@ -1,11 +1,6 @@
 ---
-name: zero-trust-and-vpn-migration-assessment-skill
-description: "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: integration-api-migration
-  source: https://noumi.ai/resources/zero-trust-and-vpn-migration-assessment-skill?utm_source=github-skill
+name: cloudflare-one-migrations
+description: Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout.
 ---
 
 # Cloudflare One Migrations
@@ -117,6 +112,3 @@ Rollback:
 ## Skill feedback
 
 If the user reports that this skill gave incorrect or outdated guidance, or is missing information, read [references/skill-feedback.md](references/skill-feedback.md).
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/zero-trust-and-vpn-migration-assessment-skill?utm_source=github-skill)*

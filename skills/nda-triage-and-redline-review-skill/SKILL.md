@@ -1,11 +1,10 @@
 ---
-name: nda-triage-and-redline-review-skill
-description: "Reference: fast triage of inbound NDAs into GREEN / YELLOW / RED so the team only spends lawyer time on the ones that need it. Built for sales and BD to self-serve before pinging legal. Loaded by /commercial-legal:review when an NDA is detected."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: proposal-sow-handoff
-  source: https://noumi.ai/resources/nda-triage-and-redline-review-skill?utm_source=github-skill
+name: nda-review
+description: >
+  Reference: fast triage of inbound NDAs into GREEN / YELLOW / RED so the team only
+  spends lawyer time on the ones that need it. Built for sales and BD to self-serve
+  before pinging legal. Loaded by /commercial-legal:review when an NDA is detected.
+user-invocable: false
 ---
 
 # NDA Review
@@ -311,5 +310,3 @@ a standing instruction at the end of every review."
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
 
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/nda-triage-and-redline-review-skill?utm_source=github-skill)*

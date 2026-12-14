@@ -1,11 +1,7 @@
 ---
-name: trade-study-and-sensitivity-analysis-skill
-description: "Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with every score cited to its source. Runs the sensitivity analysis every time — where the winner flips, which criterion the decision actually rests on, whether an option never wins under any plausible weighting — because a recommendation with no sensitivity check is a spreadsheet, not a decision. Disqualifies options that violate a hard constraint rather than scoring them low. Consumes design-space-explore's variant manifest when one exists, or a matrix filled in by hand when it doesn't. Use when someone says \"compare these options,\" \"write the trade study,\" \"which design should we pick,\" \"score these against the requirements,\" or \"how sensitive is this decision to the weighting."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: business-case-roi
-  source: https://noumi.ai/resources/trade-study-and-sensitivity-analysis-skill?utm_source=github-skill
+name: trade-study-report
+description: "Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with every score cited to its source. Runs the sensitivity analysis every time — where the winner flips, which criterion the decision actually rests on, whether an option never wins under any plausible weighting — because a recommendation with no sensitivity check is a spreadsheet, not a decision. Disqualifies options that violate a hard constraint rather than scoring them low. Consumes design-space-explore's variant manifest when one exists, or a matrix filled in by hand when it doesn't. Use when someone says \"compare these options,\" \"write the trade study,\" \"which design should we pick,\" \"score these against the requirements,\" or \"how sensitive is this decision to the weighting.\""
+compatibility: "Requires none. Reads a trade study matrix and analysis results from Microsoft 365 documents, a variant manifest from design-space-explore when one exists, and the ERP (Oracle NetSuite or Infor M3) for cost when connected. Runs entirely from a filled-in matrix and pasted figures, with no connector and no CAD backend."
 ---
 
 # Trade Study Report
@@ -238,6 +234,3 @@ has with `daily-production-report` in Chain 4.
 | `reference/sensitivity-analysis.md` | Step 4 — always, before ranking is presented as final |
 | `reference/decision-memo.md` | Steps 5 to 7 — constraint compliance, the memo, the comparison table |
 | `../../shared/contracts/variant-manifest.md` | Step 2 — reading scores from a generated or hand-authored manifest |
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/trade-study-and-sensitivity-analysis-skill?utm_source=github-skill)*

@@ -1,11 +1,6 @@
 ---
-name: executive-sales-one-pager-creation-skill
-description: "Build a customer deck, one-pager or leave-behind from your account data, call notes and approved materials, with no made-up numbers. Use when the user asks for a sales asset, one-pager, deck, leave-behind, \"create an asset for [prospect]\", or \"make something for [account]\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/executive-sales-one-pager-creation-skill?utm_source=github-skill
+name: create-an-asset
+description: Build a customer deck, one-pager or leave-behind from your account data, call notes and approved materials, with no made-up numbers. Use when the user asks for a sales asset, one-pager, deck, leave-behind, "create an asset for [prospect]", or "make something for [account]".
 ---
 
 # Create an Asset
@@ -109,6 +104,3 @@ tiers:
   gated-writes: none (the render is the deliverable; sending and
                 logging hand off to draft-outreach / log-activity)
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/executive-sales-one-pager-creation-skill?utm_source=github-skill)*

@@ -1,11 +1,23 @@
 ---
-name: google-cloud-security-architecture-review-skill
-description: "Evaluates Google Cloud workloads and provides actionable recommendations for identity management, access control, permissions and roles, network and perimeter security, data security and encryption, security logging and threat detection, software supply chain hardening, AI security, data privacy, regulatory compliance, and cloud sovereignty. The recommendations are aligned with the Security, Privacy, and Compliance pillar of the Google Cloud Well-Architected Framework (WAF). Use when the user asks about firewall rules, zero trust, shared responsibility and shared fate, audit logging, security monitoring, threat mitigation, shift-left CI/CD security, Secure AI Framework (SAIF), data residency, or hardening Google Cloud resources. Don't use for other Well-Architected Framework pillars (Cost Optimization, Operational Excellence, Reliability, Performance Optimization, or Sustainability)."
-license: MIT
+name: google-cloud-waf-security
 metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/google-cloud-security-architecture-review-skill?utm_source=github-skill
+  version: "1.0.3"
+  publisher: google
+  category: WellArchitectedFramework
+description: >-
+  Evaluates Google Cloud workloads and provides actionable recommendations for
+  identity management, access control, permissions and roles, network and
+  perimeter security, data security and encryption, security logging and threat
+  detection, software supply chain hardening, AI security, data privacy,
+  regulatory compliance, and cloud sovereignty. The recommendations are aligned
+  with the Security, Privacy, and Compliance pillar of the Google Cloud
+  Well-Architected Framework (WAF). Use when the user asks about firewall rules,
+  zero trust, shared responsibility and shared fate, audit logging, security
+  monitoring, threat mitigation, shift-left CI/CD security, Secure AI
+  Framework (SAIF), data residency, or hardening Google Cloud resources.
+  Don't use for other Well-Architected Framework pillars (Cost Optimization,
+  Operational Excellence, Reliability, Performance Optimization, or
+  Sustainability).
 ---
 
 # Google Cloud Well-Architected Framework skill for the Security, Privacy, and Compliance pillar
@@ -373,6 +385,3 @@ security recommendations:
     appropriate?
   - Are explainability techniques such as feature attributions used for model
     governance?
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/google-cloud-security-architecture-review-skill?utm_source=github-skill)*

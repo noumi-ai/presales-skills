@@ -1,11 +1,6 @@
 ---
-name: codebase-and-documentation-knowledge-graph
+name: graphify
 description: "Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/codebase-and-documentation-knowledge-graph?utm_source=github-skill
 ---
 
 # /graphify
@@ -839,6 +834,3 @@ It connects over MCP, so the user keeps working in this same agent.
 - Always show token cost in the report.
 - Never hide cohesion scores behind symbols - show the raw number.
 - Never run HTML viz on a graph with more than 5,000 nodes without warning the user.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/codebase-and-documentation-knowledge-graph?utm_source=github-skill)*

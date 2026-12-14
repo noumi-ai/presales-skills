@@ -1,11 +1,19 @@
 ---
-name: google-cloud-solution-architecture-review-skill
-description: "Interactively discovers requirements and designs holistic, multi-product system architectures, solution blueprints, and deployment recommendations for complex workloads on Google Cloud. Use when designing end-to-end cloud solutions, selecting and integrating Google Cloud services, generating architecture diagrams, or conducting requirements discovery for new cloud workloads or migrations. Don't use for single-product tasks (use product-specific skills), initial onboarding or authentication (use google-cloud-recipe-*), Well-Architected Framework reviews or audits (use google-cloud-waf-*), or workloads covered by specialized solution skills."
-license: MIT
+name: google-cloud-solution-architecture
 metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/google-cloud-solution-architecture-review-skill?utm_source=github-skill
+  version: "1.0.9"
+  publisher: google
+  category: MultiProductSolutions
+description: >-
+  Interactively discovers requirements and designs holistic, multi-product
+  system architectures, solution blueprints, and deployment recommendations for
+  complex workloads on Google Cloud. Use when designing end-to-end cloud
+  solutions, selecting and integrating Google Cloud services, generating
+  architecture diagrams, or conducting requirements discovery for new cloud
+  workloads or migrations. Don't use for single-product tasks (use
+  product-specific skills), initial onboarding or authentication (use
+  google-cloud-recipe-*), Well-Architected Framework reviews or audits (use
+  google-cloud-waf-*), or workloads covered by specialized solution skills.
 ---
 
 # Google Cloud solution-architecture workflow
@@ -277,6 +285,3 @@ Package all the generated text and code artifacts for final presentation.
     workspace.
 3.  After the user gives permission, write the code files in the user's
     workspace.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/google-cloud-solution-architecture-review-skill?utm_source=github-skill)*

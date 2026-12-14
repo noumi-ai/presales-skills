@@ -1,11 +1,6 @@
 ---
-name: interactive-architecture-playground-skill
-description: "Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when the user asks to make a playground, explorer, or interactive tool for a topic."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/interactive-architecture-playground-skill?utm_source=github-skill
+name: playground
+description: Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when the user asks to make a playground, explorer, or interactive tool for a topic.
 ---
 
 # Playground Builder
@@ -79,6 +74,3 @@ function updatePrompt() {
 - No defaults or presets → starts empty or broken on load
 - External dependencies → if CDN is down, playground is dead
 - Prompt lacks context → include enough that it's actionable without the playground
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/interactive-architecture-playground-skill?utm_source=github-skill)*

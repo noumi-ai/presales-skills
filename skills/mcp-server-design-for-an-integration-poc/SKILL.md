@@ -1,11 +1,7 @@
 ---
-name: mcp-server-design-for-an-integration-poc
-description: "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK)."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: poc-pov
-  source: https://noumi.ai/resources/mcp-server-design-for-an-integration-poc?utm_source=github-skill
+name: mcp-builder
+description: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
+license: Complete terms in LICENSE.txt
 ---
 
 # MCP Server Development Guide
@@ -254,6 +250,3 @@ Load these resources as needed during development:
   - XML format specifications
   - Example questions and answers
   - Running an evaluation with the provided scripts
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/mcp-server-design-for-an-integration-poc?utm_source=github-skill)*

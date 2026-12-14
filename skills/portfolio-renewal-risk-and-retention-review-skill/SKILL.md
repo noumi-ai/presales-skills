@@ -1,11 +1,6 @@
 ---
-name: portfolio-renewal-risk-and-retention-review-skill
-description: "Upcoming renewals with timing, risk, and uplift potential - and the renewal opportunity records to keep them honest. Use when the user asks \"what renewals are coming up\", \"renewal radar\", \"is [account] going to renew\", \"prep the [account] renewal\", or \"which renewals are at risk\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/portfolio-renewal-risk-and-retention-review-skill?utm_source=github-skill
+name: renewal-radar
+description: Upcoming renewals with timing, risk, and uplift potential - and the renewal opportunity records to keep them honest. Use when the user asks "what renewals are coming up", "renewal radar", "is [account] going to renew", "prep the [account] renewal", or "which renewals are at risk".
 ---
 
 # Renewal Radar
@@ -103,6 +98,3 @@ tiers:
                 creation, as the user accepts, within connector
                 permissions, verified per record
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/portfolio-renewal-risk-and-retention-review-skill?utm_source=github-skill)*

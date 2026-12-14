@@ -1,11 +1,6 @@
 ---
-name: deal-exit-criteria-and-advancement-review
-description: "Forward-looking gap check on one opportunity - exactly what is missing to advance it to the next stage and to close, with who does what by when. Use when the user asks \"what's missing to advance [deal]\", \"what do I need to move [opp] forward\", \"why is [deal] stuck\", or \"what's between [account] and a close\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: poc-pov
-  source: https://noumi.ai/resources/deal-exit-criteria-and-advancement-review?utm_source=github-skill
+name: deal-advance-gap
+description: Forward-looking gap check on one opportunity - exactly what is missing to advance it to the next stage and to close, with who does what by when. Use when the user asks "what's missing to advance [deal]", "what do I need to move [opp] forward", "why is [deal] stuck", or "what's between [account] and a close".
 ---
 
 # Deal Advance Gap
@@ -106,6 +101,3 @@ tiers:
   gated-writes: none - this skill only reads; updates hand off to
                 update-opportunity / log-activity
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/deal-exit-criteria-and-advancement-review?utm_source=github-skill)*

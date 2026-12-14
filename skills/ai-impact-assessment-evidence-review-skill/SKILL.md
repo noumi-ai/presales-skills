@@ -1,11 +1,14 @@
 ---
-name: ai-impact-assessment-evidence-review-skill
-description: "Run an AI impact assessment — structured intake, risk analysis, regulatory classification per regime in scope, policy consistency diff, and recommendation with conditions. Uses the house-style structure learned from the seed impact assessment in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`. Use when user says \"impact assessment for\", \"assess this AI use case\", \"run an AIA\", \"generate an AIA\", \"we need to document this AI system\", \"AI risk assessment for X\", or follows a conditional triage result."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: rfp-security-compliance
-  source: https://noumi.ai/resources/ai-impact-assessment-evidence-review-skill?utm_source=github-skill
+name: aia-generation
+description: >
+  Run an AI impact assessment — structured intake, risk analysis, regulatory
+  classification per regime in scope, policy consistency diff, and recommendation
+  with conditions. Uses the house-style structure learned from the seed impact
+  assessment in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
+  Use when user says "impact assessment for", "assess this AI use case", "run an
+  AIA", "generate an AIA", "we need to document this AI system", "AI risk
+  assessment for X", or follows a conditional triage result.
+argument-hint: "[describe the use case or system, or pass a triage result]"
 ---
 
 # /aia-generation
@@ -394,6 +397,3 @@ End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the 
 - It doesn't design the mitigations. It describes what needs mitigating; engineering
   designs the fix.
 - It doesn't substitute for a PIA when personal data is involved. Run both.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/ai-impact-assessment-evidence-review-skill?utm_source=github-skill)*

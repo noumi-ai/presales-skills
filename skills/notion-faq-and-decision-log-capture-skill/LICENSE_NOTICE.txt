@@ -1,0 +1,10 @@
+Notion FAQ and decision log capture skill
+
+Upstream publisher: OpenAI
+License: MIT / Apache-2.0
+Source: https://github.com/openai/skills/blob/main/skills/.curated/notion-knowledge-capture/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT / Apache-2.0.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.
+Apache-2.0 Note: Original copyright, patent, trademark, and attribution notices are retained.

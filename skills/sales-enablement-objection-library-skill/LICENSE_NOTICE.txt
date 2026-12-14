@@ -1,0 +1,9 @@
+Sales enablement objection library skill
+
+Upstream publisher: Corey Haines
+License: MIT
+Source: https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

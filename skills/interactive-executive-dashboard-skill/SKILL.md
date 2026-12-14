@@ -1,11 +1,7 @@
 ---
-name: interactive-executive-dashboard-skill
-description: "Build an interactive HTML dashboard with charts, filters, and tables. Use when creating an executive overview with KPI cards, turning query results into a shareable self-contained report, building a team monitoring snapshot, or needing multiple charts with filters in one browser-openable file."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/interactive-executive-dashboard-skill?utm_source=github-skill
+name: build-dashboard
+description: Build an interactive HTML dashboard with charts, filters, and tables. Use when creating an executive overview with KPI cards, turning query results into a shareable self-contained report, building a team monitoring snapshot, or needing multiple charts with filters in one browser-openable file.
+argument-hint: "<description> [data source]"
 ---
 
 # /build-dashboard - Build Interactive Dashboards
@@ -926,6 +922,3 @@ function renderTablePage(data, page, pageSize = 50) {
 - For real-time dashboards, consider connecting to a BI tool instead. These dashboards are point-in-time snapshots
 - Request "dark mode" or "presentation mode" for different styling
 - You can request a specific color scheme to match your brand
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/interactive-executive-dashboard-skill?utm_source=github-skill)*

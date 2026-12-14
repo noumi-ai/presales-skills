@@ -1,0 +1,9 @@
+Auto-routed architecture diagrams in Draw.io
+
+Upstream publisher: Agents365-ai
+License: MIT
+Source: https://github.com/Agents365-ai/drawio-skill/blob/main/skills/drawio-skill/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

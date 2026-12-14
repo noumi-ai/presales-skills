@@ -1,11 +1,6 @@
 ---
-name: executive-deal-review-and-coaching-skill
-description: "Deep-dive on a single opportunity - signal-adjusted health score, risks, gaps in qualification, and recommended next actions. Use when the user asks \"review the [account] deal\", \"deal review on [opp]\", \"is [opp] going to close\", or \"what's the risk on [deal]\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/executive-deal-review-and-coaching-skill?utm_source=github-skill
+name: deal-review
+description: Deep-dive on a single opportunity - signal-adjusted health score, risks, gaps in qualification, and recommended next actions. Use when the user asks "review the [account] deal", "deal review on [opp]", "is [opp] going to close", or "what's the risk on [deal]".
 ---
 
 # Deal Review
@@ -109,6 +104,3 @@ tiers:
   read-only:    live crm/email/transcripts/chat evidence
   gated-writes: none - suggestions hand off to update-opportunity
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/executive-deal-review-and-coaching-skill?utm_source=github-skill)*

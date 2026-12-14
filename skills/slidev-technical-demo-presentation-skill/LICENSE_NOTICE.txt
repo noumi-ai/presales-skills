@@ -1,0 +1,9 @@
+Slidev technical demo presentation skill
+
+Upstream publisher: Slidev
+License: MIT
+Source: https://github.com/slidevjs/slidev/blob/main/skills/slidev/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

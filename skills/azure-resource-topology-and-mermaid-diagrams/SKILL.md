@@ -1,11 +1,10 @@
 ---
-name: azure-resource-topology-and-mermaid-diagrams
+name: azure-resource-visualizer
 description: "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. WHEN: create architecture diagram, visualize Azure resources, show resource relationships, generate Mermaid diagram, analyze resource group, diagram my resources, architecture visualization, resource topology, map Azure infrastructure."
 license: MIT
 metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/azure-resource-topology-and-mermaid-diagrams?utm_source=github-skill
+  author: Microsoft
+  version: "1.2.3"
 ---
 
 # Azure Resource Visualizer - Architecture Diagram Generator
@@ -182,6 +181,3 @@ A successful analysis includes:
 - ✅ Professional, architect-level output
 
 Your goal is to provide clarity and insight into Azure architectures, making complex resource relationships easy to understand through excellent visualization.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/azure-resource-topology-and-mermaid-diagrams?utm_source=github-skill)*

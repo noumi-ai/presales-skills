@@ -1,11 +1,6 @@
 ---
-name: deal-signal-and-pipeline-risk-review-skill
-description: "Proactive watch over your book - deals gone quiet, close dates slipping into view, champion changes, renewal windows opening, competitor mentions - surfaced as a short alert digest you can act on. Use when the user asks \"what changed in my book\", \"any deals gone quiet\", \"what should I be worried about today\", \"run my deal signals\", or sets it up as a recurring scheduled task."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/deal-signal-and-pipeline-risk-review-skill?utm_source=github-skill
+name: deal-signals
+description: Proactive watch over your book - deals gone quiet, close dates slipping into view, champion changes, renewal windows opening, competitor mentions - surfaced as a short alert digest you can act on. Use when the user asks "what changed in my book", "any deals gone quiet", "what should I be worried about today", "run my deal signals", or sets it up as a recurring scheduled task.
 ---
 
 # Deal Signals
@@ -100,6 +95,3 @@ tiers:
   gated-writes: none - fixes hand off to update-opportunity /
                 draft-outreach / schedule-meeting
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/deal-signal-and-pipeline-risk-review-skill?utm_source=github-skill)*

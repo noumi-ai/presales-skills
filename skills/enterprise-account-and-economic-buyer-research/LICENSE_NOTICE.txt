@@ -1,0 +1,9 @@
+Enterprise account and economic buyer research
+
+Upstream publisher: GitHub / Awesome Copilot
+License: MIT
+Source: https://github.com/github/awesome-copilot/blob/main/skills/gtm-enterprise-account-planning/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

@@ -1,11 +1,13 @@
 ---
-name: executive-summary-writing-and-revision-skill
-description: "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler."
+name: humanizer
+description: |
+  Rewrite AI-sounding text so it reads like the writer without changing what it says.
+  Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line
+  closers, staged openers, forced triads, dashes everywhere, inflated claims, sales
+  language, stock AI words, bold labels, or filler.
 license: MIT
 metadata:
-  author: noumi-ai
-  stage: business-case-roi
-  source: https://noumi.ai/resources/executive-summary-writing-and-revision-skill?utm_source=github-skill
+  version: "4.0.0"
 ---
 
 # Humanizer: remove AI writing patterns
@@ -500,6 +502,3 @@ Keep the details that carry the writer's voice unless they hurt the meaning:
 ## Source
 
 The patterns come from Wikipedia's ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by WikiProject AI Cleanup, and from reviews of AI-generated text on Wikipedia and elsewhere. Most of these signals change with the model and the text type: El Attar, Dönmez, Maurer, and Falenska, "A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models" ([arXiv:2606.04177](https://arxiv.org/abs/2606.04177), 2026), which covers 30 LLMs.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/executive-summary-writing-and-revision-skill?utm_source=github-skill)*

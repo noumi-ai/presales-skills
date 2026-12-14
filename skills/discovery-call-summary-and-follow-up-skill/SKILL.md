@@ -1,11 +1,7 @@
 ---
-name: discovery-call-summary-and-follow-up-skill
-description: "Turn a call transcript or call notes into a customer follow-up email draft, an internal chat summary, and proposed CRM updates. Use when the user says \"call summary\", \"follow up on my [company] call\", \"summarize my call with [account]\", \"write the recap\", \"process this transcript\", \"process my call notes\", \"capture the objections and next steps\", or pastes rough notes or a transcript after a discovery, demo, or negotiation call."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/discovery-call-summary-and-follow-up-skill?utm_source=github-skill
+name: call-summary
+description: Turn a call transcript or call notes into a customer follow-up email draft, an internal chat summary, and proposed CRM updates. Use when the user says "call summary", "follow up on my [company] call", "summarize my call with [account]", "write the recap", "process this transcript", "process my call notes", "capture the objections and next steps", or pastes rough notes or a transcript after a discovery, demo, or negotiation call.
+argument-hint: "<call notes or transcript>"
 ---
 
 # Call Summary and Follow-Up
@@ -114,6 +110,3 @@ tiers:
   gated-writes: adds the CRM writes and sends the user asks for, within
                 connector permissions, with citations
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/discovery-call-summary-and-follow-up-skill?utm_source=github-skill)*

@@ -1,11 +1,19 @@
 ---
-name: rfp-evidence-planning-and-response-drafting-skill
-description: "Finds grant and solicitation opportunities the organization actually qualifies for, runs a hard go/no-go before anyone starts writing, drafts the application or response from past submissions and real program data, and tracks every deadline and reporting obligation that follows an award. Built for nonprofits, government contractors, and education, and it filters daily feeds like SAM.gov or DIBBS down to the handful worth bidding. Runs on Google Drive or M365 with DocuSign and Calendar deepening it, and works from uploaded past submissions plus web research when nothing is connected. Use this whenever a funding or bidding opportunity is in play — including \"find grants we qualify for,\" \"should we bid this,\" \"draft the response to this RFP,\" \"we've got 50 solicitations to filter,\" \"what's due on the federal grant,\" or \"help me write the proposal narrative."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: rfp-security-compliance
-  source: https://noumi.ai/resources/rfp-evidence-planning-and-response-drafting-skill?utm_source=github-skill
+name: grant-rfp-writer
+description: >
+  Finds grant and solicitation opportunities the organization actually
+  qualifies for, runs a hard go/no-go before anyone starts writing, drafts the
+  application or response from past submissions and real program data, and
+  tracks every deadline and reporting obligation that follows an award. Built
+  for nonprofits, government contractors, and education, and it filters daily
+  feeds like SAM.gov or DIBBS down to the handful worth bidding. Runs on
+  Google Drive or M365 with DocuSign and Calendar deepening it, and works from
+  uploaded past submissions plus web research when nothing is connected. Use
+  this whenever a funding or bidding opportunity is in play — including "find
+  grants we qualify for," "should we bid this," "draft the response to this
+  RFP," "we've got 50 solicitations to filter," "what's due on the federal
+  grant," or "help me write the proposal narrative."
+allowed-tools: Read, WebFetch
 ---
 
 # Grant and RFP Writer
@@ -152,6 +160,3 @@ The response is drafted or submitted and every deadline is on the calendar. For 
 ## Using a tool that isn't listed
 
 The connectors named in this skill are the tested paths, not a wall. If the owner wants this flow to use a tool that isn't connected or listed, offer `build-connector` — it checks the connector directory first and connects through Zapier otherwise, never hand-building against a raw API. Once the connection exists, the tool joins this skill like any other optional connector, under the same approval gates.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/rfp-evidence-planning-and-response-drafting-skill?utm_source=github-skill)*

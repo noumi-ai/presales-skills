@@ -1,11 +1,6 @@
 ---
-name: account-research-brief-for-a-first-sales-call
-description: "Research a target company and optionally a specific contact - company overview, recent news, likely priorities, and fit against your ICP. Cross-references existing CRM records. Use when the user asks to \"research [company]\", \"look into [company]\", \"prospect research on [company]\", \"look up [person]\", \"intel on [prospect]\", \"who is [person] at [company]\", or \"tell me about [company]\" when the company is a prospect rather than an existing account."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/account-research-brief-for-a-first-sales-call?utm_source=github-skill
+name: account-research
+description: Research a target company and optionally a specific contact - company overview, recent news, likely priorities, and fit against your ICP. Cross-references existing CRM records. Use when the user asks to "research [company]", "look into [company]", "prospect research on [company]", "look up [person]", "intel on [prospect]", "who is [person] at [company]", or "tell me about [company]" when the company is a prospect rather than an existing account.
 ---
 
 # Account Research
@@ -103,6 +98,3 @@ tiers:
                 enrichment tools
   gated-writes: none (record creation/logging hands off to the the skills that make changes (update-opportunity, log-activity and others))
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/account-research-brief-for-a-first-sales-call?utm_source=github-skill)*

@@ -1,11 +1,10 @@
 ---
-name: azure-architecture-cost-and-tco-estimation-skill
+name: cost-estimation
 description: "Forecast Azure spend and price planned resources or workloads. WHEN: \"forecast Azure spending\", \"project next month cost\", \"compare forecast to my planning target\", \"how much will Azure cost\", \"estimate VM cost\", \"compare storage tiers\", \"compare Azure regions\", \"retail price\", \"EA rate card\", \"negotiated pricesheet\". DO NOT USE FOR: configured budget health or alerts, bill analysis, cost spikes, rightsizing, or commitments."
 license: MIT
 metadata:
-  author: noumi-ai
-  stage: business-case-roi
-  source: https://noumi.ai/resources/azure-architecture-cost-and-tco-estimation-skill?utm_source=github-skill
+  author: Microsoft
+  version: "1.1.1"
 ---
 
 # Azure Cost Estimation
@@ -48,6 +47,3 @@ Fallback: [API mappings](references/tool-fallback.md).
 | Pricesheet pending | Honor the returned polling interval. |
 | Multiple currencies | Never combine currencies. |
 | Server error | Retry once; then report the trace ID. |
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/azure-architecture-cost-and-tco-estimation-skill?utm_source=github-skill)*

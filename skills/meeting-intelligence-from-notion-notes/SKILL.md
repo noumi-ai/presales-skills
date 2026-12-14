@@ -1,11 +1,8 @@
 ---
-name: meeting-intelligence-from-notion-notes
-description: "Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees."
-license: MIT
+name: notion-meeting-intelligence
+description: Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees.
 metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/meeting-intelligence-from-notion-notes?utm_source=github-skill
+  short-description: Prep meetings with Notion context and tailored agendas
 ---
 
 # Meeting Intelligence
@@ -61,6 +58,3 @@ After successful login, the user will have to restart codex. You should finish y
 ## References and examples
 - `reference/` — template picker and meeting templates (e.g., `template-selection-guide.md`, `status-update-template.md`, `decision-meeting-template.md`, `sprint-planning-template.md`, `one-on-one-template.md`, `retrospective-template.md`, `brainstorming-template.md`).
 - `examples/` — end-to-end meeting preps (e.g., `executive-review.md`, `project-decision.md`, `sprint-planning.md`, `customer-meeting.md`).
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/meeting-intelligence-from-notion-notes?utm_source=github-skill)*

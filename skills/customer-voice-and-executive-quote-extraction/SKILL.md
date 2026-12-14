@@ -1,11 +1,6 @@
 ---
-name: customer-voice-and-executive-quote-extraction
-description: "Surface what customers are actually saying - direct attributed quotes on a topic across call transcripts and email, across your accounts. Use when the user asks \"what are customers saying about [topic]\", \"pull quotes on [objection/feature/competitor]\", \"voice of customer on [X]\", or \"what's coming up in calls\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/customer-voice-and-executive-quote-extraction?utm_source=github-skill
+name: customer-voice
+description: Surface what customers are actually saying - direct attributed quotes on a topic across call transcripts and email, across your accounts. Use when the user asks "what are customers saying about [topic]", "pull quotes on [objection/feature/competitor]", "voice of customer on [X]", or "what's coming up in calls".
 ---
 
 # Customer Voice
@@ -98,6 +93,3 @@ tiers:
   gated-writes: none (this skill only reads; a quote never triggers an
                 action)
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/customer-voice-and-executive-quote-extraction?utm_source=github-skill)*

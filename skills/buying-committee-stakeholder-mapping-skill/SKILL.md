@@ -1,11 +1,6 @@
 ---
-name: buying-committee-stakeholder-mapping-skill
-description: "Map the people in a deal or account - roles, influence, sentiment, who's missing, and your best access path to the people you haven't reached. Use when the user asks \"who are the players at [account]\", \"who's my way in\", \"am I single-threaded on [deal]\", \"map the stakeholders\", or \"who else should I be talking to\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/buying-committee-stakeholder-mapping-skill?utm_source=github-skill
+name: stakeholder-map
+description: Map the people in a deal or account - roles, influence, sentiment, who's missing, and your best access path to the people you haven't reached. Use when the user asks "who are the players at [account]", "who's my way in", "am I single-threaded on [deal]", "map the stakeholders", or "who else should I be talking to".
 ---
 
 # Stakeholder Map
@@ -111,6 +106,3 @@ tiers:
   gated-writes: contact creation the user accepts, within connector
                 permissions, verified per record with source citations
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/buying-committee-stakeholder-mapping-skill?utm_source=github-skill)*

@@ -1,11 +1,9 @@
 ---
-name: publish-mermaid-architecture-diagrams-in-word
-description: "Export Markdown containing Mermaid code fences to Word (.docx) with embedded SVG diagrams and PNG fallbacks. Use when diagram sharpness, Office-compatible labels, or page-aware placement matters. Not for Word-to-Markdown conversion, editable Office shapes, or general slide creation."
+name: markdown-to-word-mermaid
+description: 'Export Markdown containing Mermaid code fences to Word (.docx) with embedded SVG diagrams and PNG fallbacks. Use when diagram sharpness, Office-compatible labels, or page-aware placement matters. Not for Word-to-Markdown conversion, editable Office shapes, or general slide creation.'
 license: MIT
-metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/publish-mermaid-architecture-diagrams-in-word?utm_source=github-skill
+argument-hint: 'Markdown input file and optional DOCX output path'
+user-invocable: true
 ---
 
 # Markdown to Word with Mermaid
@@ -122,6 +120,3 @@ For contribution scope, evaluation cases, and a draft submission description, se
 - A missing font can affect both PNG rendering and SVG display. Use a family installed on the rendering and viewing machines.
 - Keep the SVG and PNG paired. Replacing SVG with a screenshot defeats the vector-preserving workflow.
 - Package validation, renderer tests, agent-selection evaluation, and human visual acceptance are different checks.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/publish-mermaid-architecture-diagrams-in-word?utm_source=github-skill)*

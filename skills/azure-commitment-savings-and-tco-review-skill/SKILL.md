@@ -1,11 +1,10 @@
 ---
-name: azure-commitment-savings-and-tco-review-skill
+name: cost-optimization
 description: "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: \"optimize Azure costs\", \"reduce cloud spending\", \"rightsize resources\", \"find idle resources\", \"orphaned disk\", \"deleted VM still charged\", \"public IP still charging\", \"reservation utilization\", \"Savings Plan coverage\", \"commitment recommendation\", \"why is pay-as-you-go still charged\". DO NOT USE FOR: cost spikes, forecasts, pricing estimates, budgets, or governance."
 license: MIT
 metadata:
-  author: noumi-ai
-  stage: business-case-roi
-  source: https://noumi.ai/resources/azure-commitment-savings-and-tco-review-skill?utm_source=github-skill
+  author: Microsoft
+  version: "1.0.2"
 ---
 
 # Azure Cost Optimization
@@ -43,6 +42,3 @@ commitments. Validate queries. Fallback: [API mappings](references/tool-fallback
 | Multiple currencies | Group and report each currency separately. |
 | Missing evidence | State the gap; do not invent values. |
 | Server error | Retry once; then report the trace ID. |
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/azure-commitment-savings-and-tco-review-skill?utm_source=github-skill)*

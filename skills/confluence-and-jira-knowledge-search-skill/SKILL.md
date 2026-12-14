@@ -1,11 +1,6 @@
 ---
-name: confluence-and-jira-knowledge-search-skill
+name: search-company-knowledge
 description: "Search across company knowledge bases (Confluence, Jira, internal docs) to find and explain internal concepts, processes, and technical details. When an agent needs to: (1) Find or search for information about systems, terminology, processes, deployment, authentication, infrastructure, architecture, or technical concepts, (2) Search internal documentation, knowledge base, company docs, or our docs, (3) Explain what something is, how it works, or look up information, or (4) Synthesize information from multiple sources. Searches in parallel and provides cited answers."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/confluence-and-jira-knowledge-search-skill?utm_source=github-skill
 ---
 
 # Search Company Knowledge
@@ -490,6 +485,3 @@ This skill is for **internal company knowledge only**. Do NOT use for:
 - Always cite sources
 - Note conflicts explicitly
 - Be clear about gaps in documentation
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/confluence-and-jira-knowledge-search-skill?utm_source=github-skill)*

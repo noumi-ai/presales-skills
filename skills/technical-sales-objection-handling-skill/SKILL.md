@@ -1,11 +1,6 @@
 ---
-name: technical-sales-objection-handling-skill
-description: "Work through a live objection or competitive threat - what's really being said, the response that has worked before, and the proof points to use, grounded in your own win/loss history and customer quotes. Use when the user says \"they said we're too expensive\", \"how do I respond to [objection]\", \"[competitor] is in the deal\", \"help me handle this pushback\", or pastes an objection from an email or call."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/technical-sales-objection-handling-skill?utm_source=github-skill
+name: handle-objection
+description: Work through a live objection or competitive threat - what's really being said, the response that has worked before, and the proof points to use, grounded in your own win/loss history and customer quotes. Use when the user says "they said we're too expensive", "how do I respond to [objection]", "[competitor] is in the deal", "help me handle this pushback", or pastes an objection from an email or call.
 ---
 
 # Handle Objection
@@ -97,6 +92,3 @@ tiers:
   read-only:    live crm win/loss, transcripts, docs, email evidence
   gated-writes: none (the reply goes through draft-outreach)
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/technical-sales-objection-handling-skill?utm_source=github-skill)*

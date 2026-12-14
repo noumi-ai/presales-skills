@@ -1,6 +1,16 @@
-MIT License
+MIT License (Repository Tooling, Sync Scripts, and Catalog Metadata Only)
 
 Copyright (c) 2026 Noumi
+
+SCOPE NOTICE:
+This MIT License applies ONLY to Noumi's repository automation scripts (scripts/),
+catalog metadata (manifest.json), and documentation/index layout (README.md).
+
+All curated AI Agent Skills under skills/ are third-party open-source works
+redistributed unmodified under their respective original upstream licenses
+(Apache-2.0, MIT, ISC, MIT-0, etc.). Noumi does not claim copyright over or
+re-license those third-party skills. See THIRD_PARTY_NOTICES.md and each skill
+folder's LICENSE_NOTICE.txt for exact upstream authorship and license terms.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

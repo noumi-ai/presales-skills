@@ -1,0 +1,9 @@
+Interactive HTML prototype for design review
+
+Upstream publisher: Plannotator
+License: MIT
+Source: https://github.com/plannotator/effective-html/blob/main/skills/html-prototype/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

@@ -1,11 +1,6 @@
 ---
-name: strategic-account-planning-skill
-description: "Build or refresh a strategic account plan - current state, goals, stakeholder coverage, opportunity map, risks, and the action plan - written to a doc and key fields synced to the CRM. Use when the user says \"build an account plan for [account]\", \"update the [account] plan\", \"account planning for [account]\", or before a planning cycle / QBR."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/strategic-account-planning-skill?utm_source=github-skill
+name: account-plan
+description: Build or refresh a strategic account plan - current state, goals, stakeholder coverage, opportunity map, risks, and the action plan - written to a doc and key fields synced to the CRM. Use when the user says "build an account plan for [account]", "update the [account] plan", "account planning for [account]", or before a planning cycle / QBR.
 ---
 
 # Account Plan
@@ -99,6 +94,3 @@ tiers:
                 user accepts, within connector permissions, verified
                 per field
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/strategic-account-planning-skill?utm_source=github-skill)*

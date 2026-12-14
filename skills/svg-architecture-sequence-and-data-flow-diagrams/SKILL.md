@@ -1,11 +1,6 @@
 ---
-name: svg-architecture-sequence-and-data-flow-diagrams
-description: "SVG diagramming conventions blending a technical look with CJK-friendly typography. Use when creating flowcharts, architecture diagrams, and similar SVG figures. For one-shot generation, prefer invoking it from a subagent so the main context does not have to carry this skill plus the SVG XML; for multi-round tweaking, use it directly in the main context."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/svg-architecture-sequence-and-data-flow-diagrams?utm_source=github-skill
+name: svg-diagram
+description: SVG diagramming conventions blending a technical look with CJK-friendly typography. Use when creating flowcharts, architecture diagrams, and similar SVG figures. For one-shot generation, prefer invoking it from a subagent so the main context does not have to carry this skill plus the SVG XML; for multi-round tweaking, use it directly in the main context.
 ---
 
 # SVG Diagramming Conventions
@@ -589,6 +584,3 @@ When the user says "move box A 20px to the right", do not mechanically change bo
 - The size of the outer/background box wrapping box A
 
 **Spacing/alignment requests** ("make it tighter", "left-align it", "center it") → read the overall intent and adjust all related elements in one pass, so the user does not have to iterate pixel by pixel.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/svg-architecture-sequence-and-data-flow-diagrams?utm_source=github-skill)*

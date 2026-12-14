@@ -1,11 +1,29 @@
 ---
-name: clickable-customer-discovery-prototype-skill
+name: discovery-prototype
+display_name: "AI-DLC Discovery: Prototype"
+icon: "🔨"
 description: "Prototype phase of AI-DLC Discovery: builds a polished, clickable prototype of the core user flow, with several screens shown on a phone and in a desktop browser, in one self-contained HTML file, aimed at the riskiest assumption, then gets the persona critique and iterates with the team. Use when the user wants to build, change, or share a prototype, mockup, or click-dummy for a Discovery use case."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/clickable-customer-discovery-prototype-skill?utm_source=github-skill
+trigger: "prototype click-dummy mockup"
+patterns:
+  - pattern: '(?i)\b(?:build|create|generate|make|update|iterate)\b.{0,15}?\b(?:prototype|click-?dummy|mock-?up)\b'
+    confidence: 0.90
+inputs:
+  - name: project
+    description: "Project folder name under discovery/."
+    type: string
+    required: true
+  - name: use_case
+    description: "The selected use case."
+    type: string
+    required: true
+  - name: design_standards
+    description: "Optional: the team's design system, as a file in the working folder or a description of colors, type, and components."
+    type: string
+    required: false
+depends-on: [discovery-personas]
+tools: [file_read, file_write, open_in_session_tab]
+version: "3.2.0"
+license: MIT-0
 ---
 
 # AI-DLC Discovery: Prototype
@@ -141,6 +159,3 @@ Current: v[N] | Chosen for the handoff: [v[N], or "not yet"]
 - Which screens to cut.
 - Whether the test moment is right.
 - When to stop iterating.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/clickable-customer-discovery-prototype-skill?utm_source=github-skill)*

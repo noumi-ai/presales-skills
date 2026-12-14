@@ -1,11 +1,10 @@
 ---
-name: competitor-pricing-and-documentation-monitoring
-description: "Alert by webhook/email on web changes — use for \"monitor/watch/track/alert me when\": recurring checks on known URLs (prefer over repeated one-off scrapes) or web-wide watches for new results (queries + goal)."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: competitive-battlecards
-  source: https://noumi.ai/resources/competitor-pricing-and-documentation-monitoring?utm_source=github-skill
+name: firecrawl-monitor
+description: |
+  Alert by webhook/email on web changes — use for "monitor/watch/track/alert me when": recurring checks on known URLs (prefer over repeated one-off scrapes) or web-wide watches for new results (queries + goal).
+allowed-tools:
+  - Bash(firecrawl *)
+  - Bash(npx firecrawl-cli *)
 ---
 
 # firecrawl monitor
@@ -81,6 +80,3 @@ Read [goals.md](goals.md) when writing or refining `--goal` (and `--queries` for
 - [firecrawl-crawl](../firecrawl-crawl/SKILL.md) — one-off crawl; pair with `--crawl-url` here for recurring crawl diffs
 - [firecrawl](../firecrawl/SKILL.md) — top-level workflow guide
 - [firecrawl-build-scrape](https://github.com/firecrawl/skills/tree/main/skills/build/firecrawl-build-scrape) — building recurring checks into an app instead of running it here
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/competitor-pricing-and-documentation-monitoring?utm_source=github-skill)*

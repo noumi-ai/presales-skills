@@ -1,11 +1,8 @@
 ---
-name: technical-research-synthesis-for-notion
-description: "Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations."
-license: MIT
+name: notion-research-documentation
+description: Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations.
 metadata:
-  author: noumi-ai
-  stage: discovery-qualification
-  source: https://noumi.ai/resources/technical-research-synthesis-for-notion?utm_source=github-skill
+  short-description: Research Notion content and produce briefs/reports
 ---
 
 # Research & Documentation
@@ -60,6 +57,3 @@ After successful login, the user will have to restart codex. You should finish y
 ## References and examples
 - `reference/` — search tactics, format selection, templates, and citation rules (e.g., `advanced-search.md`, `format-selection-guide.md`, `research-summary-template.md`, `comparison-template.md`, `citations.md`).
 - `examples/` — end-to-end walkthroughs (e.g., `competitor-analysis.md`, `technical-investigation.md`, `market-research.md`, `trip-planning.md`).
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/technical-research-synthesis-for-notion?utm_source=github-skill)*

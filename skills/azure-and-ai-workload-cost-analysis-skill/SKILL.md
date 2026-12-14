@@ -1,11 +1,10 @@
 ---
-name: azure-and-ai-workload-cost-analysis-skill
+name: cost-analysis
 description: "Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: \"Azure cost breakdown\", \"most expensive resources\", \"why did my bill increase\", \"cost spike\", \"unexpected charge\", \"Cosmos DB charges\", \"Foundry model costs\", \"AKS cluster cost\", \"namespace cost\", \"enable AKS cost analysis\", \"idle AKS capacity\". DO NOT USE FOR: forecasts, pricing estimates, rightsizing, commitments, or budgets."
 license: MIT
 metadata:
-  author: noumi-ai
-  stage: business-case-roi
-  source: https://noumi.ai/resources/azure-and-ai-workload-cost-analysis-skill?utm_source=github-skill
+  author: Microsoft
+  version: "1.1.2"
 ---
 
 # Azure Cost Analysis
@@ -45,6 +44,3 @@ Use cost tools and Resource Graph first. If an operation is unavailable, follow
 | Empty result | Distinguish no data from unavailable data. |
 | Multiple currencies | Report each currency separately. |
 | Server error | Retry once; then stop with the trace ID. |
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/azure-and-ai-workload-cost-analysis-skill?utm_source=github-skill)*

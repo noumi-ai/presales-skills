@@ -1,0 +1,9 @@
+HTML visual explanations for system workflows
+
+Upstream publisher: Nico Bailon
+License: MIT
+Source: https://github.com/nicobailon/visual-explainer/blob/main/plugins/visual-explainer/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

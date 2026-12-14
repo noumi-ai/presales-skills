@@ -1,11 +1,7 @@
 ---
-name: customer-technical-escalation-briefing-skill
-description: "Package an escalation for engineering, product, or leadership with full context. Use when a bug needs engineering attention beyond normal support, multiple customers report the same issue, a customer is threatening to churn, or an issue has sat unresolved past its SLA."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/customer-technical-escalation-briefing-skill?utm_source=github-skill
+name: customer-escalation
+description: Package an escalation for engineering, product, or leadership with full context. Use when a bug needs engineering attention beyond normal support, multiple customers report the same issue, a customer is threatening to churn, or an issue has sat unresolved past its SLA.
+argument-hint: "<issue summary> [customer name]"
 ---
 
 # /customer-escalation
@@ -250,6 +246,3 @@ When de-escalating:
 5. Maintain ownership of the customer relationship even after escalating the technical issue
 6. Follow up proactively — don't wait for the receiving team to come to you
 7. Document everything — the escalation trail is valuable for pattern detection and process improvement
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/customer-technical-escalation-briefing-skill?utm_source=github-skill)*

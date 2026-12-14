@@ -1,11 +1,8 @@
 ---
-name: notion-faq-and-decision-log-capture-skill
-description: "Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking."
-license: MIT
+name: notion-knowledge-capture
+description: Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking.
 metadata:
-  author: noumi-ai
-  stage: presales-ops-qbr
-  source: https://noumi.ai/resources/notion-faq-and-decision-log-capture-skill?utm_source=github-skill
+  short-description: Capture conversations into structured Notion pages
 ---
 
 # Knowledge Capture
@@ -57,6 +54,3 @@ After successful login, the user will have to restart codex. You should finish y
 ## References and examples
 - `reference/` — database schemas and templates (e.g., `team-wiki-database.md`, `how-to-guide-database.md`, `faq-database.md`, `decision-log-database.md`, `documentation-database.md`, `learning-database.md`, `database-best-practices.md`).
 - `examples/` — capture patterns in practice (e.g., `decision-capture.md`, `how-to-guide.md`, `conversation-to-faq.md`).
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/notion-faq-and-decision-log-capture-skill?utm_source=github-skill)*

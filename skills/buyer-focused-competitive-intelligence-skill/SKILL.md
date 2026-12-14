@@ -1,11 +1,6 @@
 ---
-name: buyer-focused-competitive-intelligence-skill
-description: "Competitive analysis two ways - the in-deal play against a named competitor, and win/loss patterns, competitor mentions, and battlecards across the book. Use when the user asks \"competitive intel\", \"research competitors\", \"how do we compare to [competitor]\", \"what's new with [competitor]\", \"battlecard for [competitor]\", \"how do we beat [competitor]\", \"what's the play against [competitor] in [deal]\", \"where are we losing to [competitor]\", \"win/loss patterns\", \"competitive analysis\", \"refresh the battlecards\", or on a weekly schedule."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: competitive-battlecards
-  source: https://noumi.ai/resources/buyer-focused-competitive-intelligence-skill?utm_source=github-skill
+name: competitive-intelligence
+description: Competitive analysis two ways - the in-deal play against a named competitor, and win/loss patterns, competitor mentions, and battlecards across the book. Use when the user asks "competitive intel", "research competitors", "how do we compare to [competitor]", "what's new with [competitor]", "battlecard for [competitor]", "how do we beat [competitor]", "what's the play against [competitor] in [deal]", "where are we losing to [competitor]", "win/loss patterns", "competitive analysis", "refresh the battlecards", or on a weekly schedule.
 ---
 
 # Competitive Intelligence
@@ -106,6 +101,3 @@ tiers:
   gated-writes: none - competitor-field backfills hand off to
                 update-opportunity
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/buyer-focused-competitive-intelligence-skill?utm_source=github-skill)*

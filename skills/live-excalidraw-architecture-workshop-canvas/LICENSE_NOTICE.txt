@@ -1,0 +1,9 @@
+Live Excalidraw architecture workshop canvas
+
+Upstream publisher: yctimlin
+License: MIT
+Source: https://github.com/yctimlin/mcp_excalidraw/blob/main/skills/excalidraw-skill/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

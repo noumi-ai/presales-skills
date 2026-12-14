@@ -1,11 +1,10 @@
 ---
-name: art-direction-for-customer-demo-interfaces
+name: hallmark
 description: "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`."
-license: MIT
+argument-hint: "<prompt> | redesign <path> | audit <path>"
+version: 2.0.0
 metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/art-direction-for-customer-demo-interfaces?utm_source=github-skill
+  opencode/slash: "true"
 ---
 
 # Hallmark
@@ -153,6 +152,3 @@ Verification is budgeted: one batched inspection, one fix batch, at most one con
 ## Branches
 
 [`references/flow.md`](references/flow.md), one section at a time: component scope, app screens, signal 8, comp before build, the harness levers, the pre-flight edge cases, **fast mode** (`--fast`, or a prompt that says quick, rough or prototype) and the edit-time hook. In an existing project, name the files you will touch first; never delete a route or a component tree without a file-level plan the user approved.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/art-direction-for-customer-demo-interfaces?utm_source=github-skill)*

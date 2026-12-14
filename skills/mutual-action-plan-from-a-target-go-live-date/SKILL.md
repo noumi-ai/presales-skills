@@ -1,11 +1,6 @@
 ---
-name: mutual-action-plan-from-a-target-go-live-date
-description: "Build the business case and mutual action plan for a deal - the why-buy/why-now story, the ROI framing, and the dated step-by-step path to signature shared with the customer. Use when the user says \"build a close plan for [deal]\", \"mutual action plan for [account]\", \"business case for [opp]\", or \"what's the path to signature\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: poc-pov
-  source: https://noumi.ai/resources/mutual-action-plan-from-a-target-go-live-date?utm_source=github-skill
+name: close-plan
+description: Build the business case and mutual action plan for a deal - the why-buy/why-now story, the ROI framing, and the dated step-by-step path to signature shared with the customer. Use when the user says "build a close plan for [deal]", "mutual action plan for [account]", "business case for [opp]", or "what's the path to signature".
 ---
 
 # Close Plan
@@ -110,6 +105,3 @@ tiers:
                 user accepts, within connector permissions, verified
                 with citations
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/mutual-action-plan-from-a-target-go-live-date?utm_source=github-skill)*

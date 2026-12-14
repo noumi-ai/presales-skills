@@ -1,0 +1,9 @@
+System architecture diagrams with stack icons
+
+Upstream publisher: caru-ini
+License: MIT
+Source: https://github.com/caru-ini/stack-diagram/blob/main/skills/stack-diagram/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

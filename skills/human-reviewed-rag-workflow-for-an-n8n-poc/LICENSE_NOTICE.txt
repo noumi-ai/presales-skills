@@ -1,0 +1,9 @@
+Human-reviewed RAG workflow for an n8n PoC
+
+Upstream publisher: Romuald Czlonkowski
+License: MIT
+Source: https://github.com/czlonkowski/n8n-mcp/blob/main/data/skills/n8n-agents/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

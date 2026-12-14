@@ -1,0 +1,9 @@
+Interface design research for a demo prototype
+
+Upstream publisher: NextLevelBuilder
+License: MIT
+Source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md
+
+Commercial Use & Redistribution Status: Permitted under MIT.
+This notice is bundled inside the downloadable package to fulfill upstream attribution
+and license preservation requirements.

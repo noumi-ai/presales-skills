@@ -1,11 +1,6 @@
 ---
-name: quarterly-win-loss-interview-analysis-skill
-description: "Analyze recently closed opportunities to find patterns in what wins and what loses - stage of loss, common objections from transcripts, deal characteristics. Leader-focused. Use when the user asks \"win loss review\", \"why are we losing deals\", \"what's working\", or \"analyze closed opps\"."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: competitive-battlecards
-  source: https://noumi.ai/resources/quarterly-win-loss-interview-analysis-skill?utm_source=github-skill
+name: win-loss-review
+description: Analyze recently closed opportunities to find patterns in what wins and what loses - stage of loss, common objections from transcripts, deal characteristics. Leader-focused. Use when the user asks "win loss review", "why are we losing deals", "what's working", or "analyze closed opps".
 ---
 
 # Win-Loss Review
@@ -92,6 +87,3 @@ tiers:
   read-only:    live crm set with history + transcript/email evidence
   gated-writes: none - field backfills hand off to update-opportunity
 ```
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/quarterly-win-loss-interview-analysis-skill?utm_source=github-skill)*

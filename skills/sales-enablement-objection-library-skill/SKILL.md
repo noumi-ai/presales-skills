@@ -1,11 +1,8 @@
 ---
-name: sales-enablement-objection-library-skill
+name: sales-enablement
 description: "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see customer-research. For website copy, see copywriting. For cold emails, see cold-email. For the offer, see offers."
-license: MIT
 metadata:
-  author: noumi-ai
-  stage: competitive-battlecards
-  source: https://noumi.ai/resources/sales-enablement-objection-library-skill?utm_source=github-skill
+  version: 2.4.4
 ---
 
 # Sales Enablement
@@ -435,6 +432,3 @@ For partner sales enablement, see the [tools registry](https://github.com/coreyh
 **If the [designskills](https://github.com/zstvns/design-skills) library is installed**, hand off the visual work:
 
 - **collateral-design**: For laying out the deck or one-pager from the finished outline and copy
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/sales-enablement-objection-library-skill?utm_source=github-skill)*

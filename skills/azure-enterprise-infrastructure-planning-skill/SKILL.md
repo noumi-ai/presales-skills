@@ -1,11 +1,10 @@
 ---
-name: azure-enterprise-infrastructure-planning-skill
+name: azure-enterprise-infra-planner
 description: "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF alignment. Generates Bicep or Terraform directly (no azd). WHEN: 'plan Azure infrastructure', 'architect Azure landing zone', 'design hub-spoke network', 'plan multi-region DR topology', 'set up VNets firewalls and private endpoints', 'subscription-scope Bicep deployment', 'Azure Backup for VM workloads'. PREFER azure-prepare FOR app-centric workflows."
 license: MIT
 metadata:
-  author: noumi-ai
-  stage: architecture-diagrams
-  source: https://noumi.ai/resources/azure-enterprise-infrastructure-planning-skill?utm_source=github-skill
+  author: Microsoft
+  version: "1.4.2"
 ---
 
 # Azure Enterprise Infra Planner
@@ -105,6 +104,3 @@ flowchart TD
 | IaC validation failure | `az bicep build` or `terraform validate` returns errors | Fix the generated code and re-validate; notify user if unresolved |
 | Pairing constraint violation | Incompatible SKU or resource combination | Fix in plan before proceeding to IaC generation |
 | Infra plan or IaC files not found | Files written to wrong location or not created | Verify files exist at `<project-root>/.azure/` and `<project-root>/infra/`; if missing, re-create the files by following [workflow.md](references/workflow.md) exactly |
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/azure-enterprise-infrastructure-planning-skill?utm_source=github-skill)*

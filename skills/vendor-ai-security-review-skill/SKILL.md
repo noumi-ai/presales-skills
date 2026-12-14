@@ -1,11 +1,12 @@
 ---
-name: vendor-ai-security-review-skill
-description: "Review vendor AI terms — agreement, addendum, or ToS AI provisions — against your governance positions; flag training-on-data, liability, model changes, and AI policy consistency. Use when user says \"review this AI agreement\", \"check OpenAI terms\", \"what did we agree to with [vendor]\", \"vendor sent an AI addendum\", \"is this AI contract okay\", or attaches vendor AI terms."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: rfp-security-compliance
-  source: https://noumi.ai/resources/vendor-ai-security-review-skill?utm_source=github-skill
+name: vendor-ai-review
+description: >
+  Review vendor AI terms — agreement, addendum, or ToS AI provisions — against your
+  governance positions; flag training-on-data, liability, model changes, and AI policy
+  consistency. Use when user says "review this AI agreement", "check OpenAI terms",
+  "what did we agree to with [vendor]", "vendor sent an AI addendum", "is this AI
+  contract okay", or attaches vendor AI terms.
+argument-hint: "[vendor name, or attach the contract]"
 ---
 
 # /vendor-ai-review
@@ -320,6 +321,3 @@ End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the 
   per the escalation table in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
 - It doesn't evaluate vendor security posture beyond what's in the agreement —
   that's a security team function.
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/vendor-ai-security-review-skill?utm_source=github-skill)*

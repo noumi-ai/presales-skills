@@ -1,11 +1,6 @@
 ---
-name: slidev-technical-demo-presentation-skill
-description: "Create and present web-based slidedecks for developers using Slidev with Markdown, Vue components, code highlighting, animations, and interactive features. Use when building technical presentations, conference talks, code walkthroughs, teaching materials, or developer decks."
-license: MIT
-metadata:
-  author: noumi-ai
-  stage: demo-storytelling
-  source: https://noumi.ai/resources/slidev-technical-demo-presentation-skill?utm_source=github-skill
+name: slidev
+description: Create and present web-based slidedecks for developers using Slidev with Markdown, Vue components, code highlighting, animations, and interactive features. Use when building technical presentations, conference talks, code walkthroughs, teaching materials, or developer decks.
 ---
 
 # Slidev - Presentation Slides for Developers
@@ -202,6 +197,3 @@ Presenter notes go here
 - Documentation: https://sli.dev
 - Theme Gallery: https://sli.dev/resources/theme-gallery
 - Showcases: https://sli.dev/resources/showcases
-
----
-*Interactive preview, downloadable worked example, and free web workspace: [View on Noumi Free Presales Library](https://noumi.ai/resources/slidev-technical-demo-presentation-skill?utm_source=github-skill)*
