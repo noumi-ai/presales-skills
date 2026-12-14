@@ -263,16 +263,14 @@ def build_repo(repo_root, catalog):
 </p>
 
 <p align="center">
-  <a href="https://noumi.ai/resources/ai-skills?utm_source=github-skills"><img src="https://img.shields.io/badge/AI_Skills-{len(manifest)}_Ready-1B4332?style=flat-square" alt="AI Skills" /></a>
-  <a href="https://noumi.ai/resources?utm_source=github-skills"><img src="https://img.shields.io/badge/Presales_Stages-10_Stages-1D4ED8?style=flat-square" alt="10 Stages" /></a>
-  <img src="https://img.shields.io/badge/Works_With-Claude_Code_%7C_Cursor_%7C_Codex_%7C_OpenClaw_%7C_Gemini_CLI-111827?style=flat-square" alt="Supported Agents" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4B5563?style=flat-square" alt="MIT License" /></a>
+  <a href="https://noumi.ai/resources/ai-skills?utm_source=github-skills"><strong>Web Library ({len(manifest)} Skills)</strong></a> ·
+  <a href="https://github.com/noumi-ai/presales-resources"><strong>165 Free Presales Resources</strong></a> ·
+  <a href="https://noumi.ai/use-cases-library?utm_source=github-skills"><strong>Use Cases</strong></a> ·
+  <a href="https://noumi.ai?utm_source=github-skills"><strong>noumi.ai</strong></a> ·
+  <a href="LICENSE"><strong>MIT License</strong></a>
 </p>
 
-<p align="center">
-  <strong>Production-grade Agent Skills (<code>SKILL.md</code>) for Solution Engineers, Solution Consultants, and Presales Architects.</strong><br/>
-  Synced automatically from the <a href="https://noumi.ai/resources/ai-skills?utm_source=github-skills">Noumi Free Presales Resource Library</a> · Need editable Excel/Word/PPTX templates too? See <a href="https://github.com/noumi-ai/presales-resources"><code>noumi-ai/presales-resources</code></a>.
-</p>
+> **76 production-ready `SKILL.md` workflows** for Solution Engineers, Solution Consultants, and Presales Architects — covering Discovery, RFPs, Security Questionnaires, PoCs, Architecture Diagrams, ROI Models, and SOW Handoff. Synced daily from [Noumi Free Presales Library](https://noumi.ai/resources/ai-skills?utm_source=github-skills).
 
 ---
 
