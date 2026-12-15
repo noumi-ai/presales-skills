@@ -234,4 +234,4 @@ Each skill folder preserves the **unmodified upstream `SKILL.md`**, all supporti
 
 ---
 
-*Auto-synced daily from [`noumi.ai/resources/ai-skills`](https://noumi.ai/resources/ai-skills?utm_source=github-skills) (last synced: `2026-12-14`) · Curated open-source skills retain their [original upstream licenses](THIRD_PARTY_NOTICES.md).*
+*Auto-synced daily from [`noumi.ai/resources/ai-skills`](https://noumi.ai/resources/ai-skills?utm_source=github-skills) (last synced: `2026-12-15`) · Curated open-source skills retain their [original upstream licenses](THIRD_PARTY_NOTICES.md).*
