@@ -346,7 +346,8 @@ def build_repo(repo_root, catalog):
   <a href="#browse-by-presales-deal-stage"><strong>Deal Stages</strong></a> ·
   <a href="#full-skills-directory-{len(manifest)}-curated-skills"><strong>All {len(manifest)} Skills</strong></a> ·
   <a href="THIRD_PARTY_NOTICES.md"><strong>Attribution &amp; Licenses</strong></a> ·
-  <a href="https://github.com/noumi-ai/presales-resources"><strong>165 Templates &amp; Resources</strong></a>
+  <a href="https://github.com/noumi-ai/presales-resources"><strong>165 Templates &amp; Resources</strong></a> ·
+  <a href="https://github.com/noumi-ai/project-memes"><strong>Project Memes</strong></a>
 </p>
 
 # Curated Presales AI Agent Skills ({len(manifest)} Open-Source `SKILL.md` Workflows)
